@@ -1,13 +1,14 @@
 ---
 title: Enhancement Three
+parent: CS 499 Capstone
 nav_order: 5
 ---
 
 # Enhancement Three: Databases
 
-- [Original Android app (CS 360)](https://github.com/ConfidentNerd/cs499-capstone/tree/main/original/WeightTracker)
-- [Enhanced code (pull request #3)](https://github.com/ConfidentNerd/cs499-capstone/pull/3)
-- [Current version of the web app](https://github.com/ConfidentNerd/cs499-capstone)
+- [Original Android app (CS 360)](https://github.com/ConfidentNerd/cs-degree-portfolio/tree/main/cs499-capstone/original/WeightTracker)
+- [Enhanced code (category 3 commit)](https://github.com/ConfidentNerd/cs-degree-portfolio/commit/5a482dc139144f1e32a0d470b108f2270a5dce89)
+- [Current version of the web app](https://github.com/ConfidentNerd/cs-degree-portfolio/tree/main/cs499-capstone)
 
 **Briefly describe the artifact. What is it? When was it created?**
 

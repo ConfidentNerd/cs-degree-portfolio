@@ -1,13 +1,14 @@
 ---
 title: Enhancement Two
+parent: CS 499 Capstone
 nav_order: 4
 ---
 
 # Enhancement Two: Algorithms and Data Structures
 
-- [Original Android app (CS 360)](https://github.com/ConfidentNerd/cs499-capstone/tree/main/original/WeightTracker)
-- [Enhanced code (pull request #2)](https://github.com/ConfidentNerd/cs499-capstone/pull/2)
-- [Current version of the web app](https://github.com/ConfidentNerd/cs499-capstone)
+- [Original Android app (CS 360)](https://github.com/ConfidentNerd/cs-degree-portfolio/tree/main/cs499-capstone/original/WeightTracker)
+- [Enhanced code (category 2 commit)](https://github.com/ConfidentNerd/cs-degree-portfolio/commit/1ed2ea05c3f85c367930b9c1008d97f938a9d585)
+- [Current version of the web app](https://github.com/ConfidentNerd/cs-degree-portfolio/tree/main/cs499-capstone)
 
 **Briefly describe the artifact. What is it? When was it created?**
 

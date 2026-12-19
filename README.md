@@ -2,6 +2,8 @@
 
 A collection of academic projects and coursework from my Computer Science degree, documenting some of the code I wrote along the way.
 
+Site: [confidentnerd.github.io/cs-degree-portfolio](https://confidentnerd.github.io/cs-degree-portfolio/)
+
 ## Repository Structure
 
 * **`cs210-cpp-investment-calculator/`**
@@ -22,3 +24,5 @@ A collection of academic projects and coursework from my Computer Science degree
   * A Python notebook that uses deep Q-learning to train an agent to find its way through an 8x8 maze.
 * **`cs465-fullstack-travlr-app/`**
   * A full-stack travel booking web app built with the MEAN stack, using an Express website for customers and an Angular SPA for admins to manage trips, with JWT authentication to secure the API.
+* **`cs499-capstone/`**
+  * My CS 499 capstone. The CS 360 Android weight tracker, rebuilt as a responsive full-stack web app with TypeScript, Bun and Hono.

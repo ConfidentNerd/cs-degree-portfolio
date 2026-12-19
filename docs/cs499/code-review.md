@@ -1,5 +1,6 @@
 ---
 title: Code Review
+parent: CS 499 Capstone
 nav_order: 2
 ---
 

@@ -1,6 +1,7 @@
 ---
-title: Professional Self-Assessment
-nav_order: 1
+title: CS 499 Capstone
+nav_order: 2
+has_children: true
 ---
 
 # Professional Self-Assessment

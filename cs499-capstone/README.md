@@ -1,9 +1,9 @@
 # cs499-capstone
 CS 499 capstone project for my CS degree at SNHU
 
-ePortfolio: [confidentnerd.github.io/cs499-capstone](https://confidentnerd.github.io/cs499-capstone/)
+ePortfolio: [confidentnerd.github.io/cs-degree-portfolio/cs499](https://confidentnerd.github.io/cs-degree-portfolio/cs499/)
 
-Other coursework: [cs-degree-portfolio](https://github.com/ConfidentNerd/cs-degree-portfolio)
+Other coursework: [cs-degree-portfolio](../README.md)
 
 ## Weight Tracker
 
@@ -21,7 +21,6 @@ Some features include:
 - `tests/` automated tests
 - `benchmarks/` naive vs sliding window moving average
 - `original/` the original Android app from CS 360
-- `docs/` the ePortfolio (GitHub Pages)
 
 ## Run it
 

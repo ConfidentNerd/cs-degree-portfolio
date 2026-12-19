@@ -1,13 +1,14 @@
 ---
 title: Enhancement One
+parent: CS 499 Capstone
 nav_order: 3
 ---
 
 # Enhancement One: Software Design and Engineering
 
-- [Original Android app (CS 360)](https://github.com/ConfidentNerd/cs499-capstone/tree/main/original/WeightTracker)
-- [Enhanced code (pull request #1)](https://github.com/ConfidentNerd/cs499-capstone/pull/1)
-- [Current version of the web app](https://github.com/ConfidentNerd/cs499-capstone)
+- [Original Android app (CS 360)](https://github.com/ConfidentNerd/cs-degree-portfolio/tree/main/cs499-capstone/original/WeightTracker)
+- [Enhanced code (category 1 commit)](https://github.com/ConfidentNerd/cs-degree-portfolio/commit/82502c79bf51c94e48deba479b95d2838d5cb600)
+- [Current version of the web app](https://github.com/ConfidentNerd/cs-degree-portfolio/tree/main/cs499-capstone)
 
 **Briefly describe the artifact. What is it? When was it created?**
 
